@@ -1,0 +1,9 @@
+[programs.localnet]
+gamefi_staking = "STAKING_PROGRAM_ID_HERE"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "mocha -t 100000"
