@@ -52,4 +52,4 @@ Ama Anchor CLI kullanarak projeyi organize etmek ve her modülü geliştirmek i�
 - Ödeme transferleri için `system_instruction::transfer` veya SPL token transferi ile güvenli transfer uygula.
 - Off-chain game server: sonuçları imzala ve `settle_match` çağırırken imzaları doğrula.
 
-Eğer istersen bu zip içinden belirli bir modülün tam çalışan örneğini (minting + CPI + test) yazayım.
+
