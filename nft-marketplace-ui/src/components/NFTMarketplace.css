@@ -1,0 +1,527 @@
+.nft-marketplace {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.marketplace-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.marketplace-header h1 {
+  color: #2d3748;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.status-bar {
+  margin: 20px 0;
+  min-height: 24px;
+}
+
+.status {
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #4a5568;
+  font-weight: 500;
+  display: inline-block;
+  max-width: 600px;
+  word-wrap: break-word;
+}
+
+.tab-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  background: #f7fafc;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 30px;
+  border: 2px solid #e2e8f0;
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #718096;
+  transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+  background: #e2e8f0;
+  color: #4a5568;
+}
+
+.tab-button.active {
+  background: #4299e1;
+  color: white;
+  box-shadow: 0 4px 12px rgba(66, 153, 225, 0.3);
+}
+
+.tab-content {
+  min-height: 400px;
+}
+
+/* Admin Panel */
+.admin-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 2px solid #e2e8f0;
+}
+
+.admin-panel h2 {
+  color: #2d3748;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.marketplace-setup,
+.template-creation {
+  background: #f7fafc;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.marketplace-setup h3,
+.template-creation h3 {
+  color: #4a5568;
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group input {
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #a0aec0;
+}
+
+/* Action Buttons */
+.action-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: none;
+}
+
+.action-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.action-button.primary {
+  background: linear-gradient(135deg, #4299e1, #3182ce);
+  color: white;
+  box-shadow: 0 4px 12px rgba(66, 153, 225, 0.3);
+}
+
+.action-button.primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(66, 153, 225, 0.4);
+}
+
+/* Marketplace Grid */
+.marketplace-grid,
+.my-nfts {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 2px solid #e2e8f0;
+}
+
+.marketplace-grid h2,
+.my-nfts h2 {
+  color: #2d3748;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #718096;
+}
+
+.empty-state p {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.empty-state p:first-child {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+/* NFT Grid */
+.nft-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.nft-card {
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-color: #cbd5e0;
+}
+
+.clickable-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  border-color: #4299e1 !important;
+}
+
+.nft-image {
+  height: 200px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.nft-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder-image {
+  font-size: 48px;
+  color: white;
+  opacity: 0.8;
+}
+
+.nft-details {
+  padding: 20px;
+}
+
+.nft-details h3 {
+  color: #2d3748;
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.nft-details .symbol {
+  color: #718096;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.nft-details .minted,
+.nft-details .mint,
+.nft-details .amount {
+  color: #4a5568;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.price-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2d3748;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nft-marketplace {
+    padding: 15px;
+  }
+  
+  .marketplace-header h1 {
+    font-size: 2rem;
+  }
+  
+  .tab-navigation {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .tab-button {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .nft-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .admin-panel,
+  .marketplace-grid,
+  .my-nfts {
+    padding: 20px;
+  }
+  
+  .price-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .marketplace-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .nft-card {
+    margin: 0 -5px;
+  }
+  
+  .nft-image {
+    height: 150px;
+  }
+  
+  .placeholder-image {
+    font-size: 36px;
+  }
+}
+
+/* Presale styles */
+.presale-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.presale-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.presale-header h2 {
+  color: #8b5cf6;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.presale-header p {
+  color: #6b7280;
+  font-size: 1.2rem;
+}
+
+.loading-section {
+  text-align: center;
+  padding: 40px;
+  background: #f8fafc;
+  border-radius: 15px;
+  border: 2px dashed #d1d5db;
+}
+
+.loading-section h3 {
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.presale-setup {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+  border: 2px solid #f59e0b;
+}
+
+.presale-setup h3 {
+  color: #92400e;
+  margin-bottom: 15px;
+}
+
+.presale-setup p {
+  color: #b45309;
+  margin-bottom: 20px;
+}
+
+.access-pass-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.1);
+  border: 2px solid #e5e7eb;
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.nft-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.nft-card-header h3 {
+  color: #8b5cf6;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.nft-symbol {
+  background: #8b5cf6;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.access-pass-details {
+  margin: 25px 0;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row span:first-child {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.detail-row span:last-child {
+  color: #374151;
+  font-weight: 600;
+}
+
+.status-active {
+  color: #10b981 !important;
+}
+
+.status-inactive {
+  color: #ef4444 !important;
+}
+
+.access-pass-benefits {
+  background: #f0fdf4;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 25px 0;
+  border: 1px solid #bbf7d0;
+}
+
+.access-pass-benefits h4 {
+  color: #059669;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.access-pass-benefits ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.access-pass-benefits li {
+  color: #047857;
+  margin-bottom: 8px;
+  padding-left: 0;
+}
+
+.presale-waiting {
+  text-align: center;
+  padding: 40px;
+  background: #fef2f2;
+  border-radius: 15px;
+  border: 2px solid #fecaca;
+}
+
+.presale-waiting h3 {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.presale-waiting p {
+  color: #991b1b;
+}
+
+.access-granted {
+  text-align: center;
+  padding: 40px;
+  background: #f0fdf4;
+  border-radius: 15px;
+  border: 2px solid #bbf7d0;
+}
+
+.access-granted h3 {
+  color: #059669;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+.access-granted p {
+  color: #047857;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+} 
